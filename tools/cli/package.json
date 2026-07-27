@@ -8,16 +8,16 @@
     "galaxy": "./dist/tools/cli/src/index.js"
   },
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
+    "build": "node init && tsc",
+    "dev": "node init && tsc --watch",
     "clean": "rm -rf dist",
     "lint": "echo 'No linting configured for CLI'",
     "type-check": "tsc --noEmit",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "start": "node dist/src/index.js",
-    "start:ts": "tsx src/index.ts"
+    "start": "node init && node dist/src/index.js",
+    "start:ts": "node init && tsx src/index.ts"
   },
   "dependencies": {
     "@galaxy-kj/core-defi-protocols": "^5.0.0",
